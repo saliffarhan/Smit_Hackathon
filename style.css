@@ -1,0 +1,12 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+/* Here you will See All section CSS code */
+
+@import url("/css/nav.css");
+@import url("/css/hero.css");
+@import url("/css/about.css");
